@@ -4,7 +4,7 @@
 
 > ⚠️ **Status: Tidak Aktif**
 > Semua fitur API Sparkle telah dipindahkan sepenuhnya ke platform **Maelyn**.
-> Silakan gunakan [https://maelyn.sbs](https://maelyn.sbs) untuk mengakses fitur-fitur terbaru dan dukungan penuh.
+> Silakan gunakan [https://maelyn.sbs](https://maelyn.eu) untuk mengakses fitur-fitur terbaru dan dukungan penuh.
 
 ---
 
@@ -14,7 +14,7 @@ Mohon gunakan layanan baru tersebut untuk pengalaman yang optimal.
 
 🔗 Kunjungi:
 
-* 🌐 **[Maelyn Tech](https://maelyn.sbs)** — Layanan API terbaru
+* 🌐 **[Maelyn Tech](https://maelyn.eu)** — Layanan API terbaru
 * 🌐 **[Maelyn Group](https://maelyn.my.id)**
 
 ---
